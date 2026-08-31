@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title data-brand="name">Rose Cafe | Victorian Teal & Rose Bistro, Saket</title>
+  
+  <!-- Google Fonts: Playfair Display, Dancing Script, Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Dancing Script"', 'cursive'],
+            sans: ['"Outfit"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-[#f4f8f8] text-[#24161a] font-sans antialiased">
+
+  <!-- HEADER NAVBAR -->
+  <header id="main-navbar" class="sticky top-0 z-40 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="text-3xl font-bold font-heading text-[#24161a] tracking-tight" data-brand="name">
+          Rose Cafe
+        </span>
+        <span class="badge-teal px-2.5 py-0.5 rounded-full text-xs font-bold">Saket, Delhi</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 font-semibold text-xs tracking-wider uppercase text-neutral-600">
+        <a href="index.html" class="text-[#7a2e44] font-bold">Home</a>
+        <a href="menu.html" class="hover:text-[#7a2e44] transition-colors">Menu</a>
+        <a href="wellness-knowledge.html" class="hover:text-[#7a2e44] transition-colors">Food Science 🧬</a>
+        <a href="about.html" class="hover:text-[#7a2e44] transition-colors">Our Story</a>
+        <a href="pet-garden.html" class="hover:text-[#7a2e44] transition-colors">Pet Garden 🐾</a>
+        <a href="reservations.html" class="hover:text-[#7a2e44] transition-colors">Reservations</a>
+      </nav>
+
+      <a href="reservations.html" class="btn-rosewood px-6 py-2.5 rounded-full text-xs font-bold shadow-md shadow-[#7a2e44]/20 transition-all transform hover:scale-105">
+        Book Table
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="py-12 md:py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      
+      <div class="lg:col-span-6 space-y-6">
+        
+        <div class="flex flex-wrap items-center gap-3">
+          <div id="live-status-badge" class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold shadow-sm">
+            🟢 Open Today (12 PM - 11 PM)
+          </div>
+          <span class="badge-pink px-3 py-1 rounded-full text-xs font-bold">
+            🌹 Signature Teal & Rose Wall Mural
+          </span>
+        </div>
+
+        <h1 class="text-5xl sm:text-6xl font-bold font-heading leading-tight text-[#24161a]">
+          Where Teal Turquoise Meets <span class="text-[#7a2e44]">Blush Pink Roses</span>
+        </h1>
+
+        <p class="font-script text-2xl text-[#8c3851] leading-relaxed">
+          "Delhi's iconic teal floral sanctuary tucked away in Saidulajab..."
+        </p>
+
+        <p class="text-sm text-neutral-600 leading-relaxed max-w-lg" data-brand="shortDesc">
+          Delhi's iconic Victorian sanctuary serving specialty coffee, Italian mains & artisanal pastries in Saidulajab, Saket.
+        </p>
+
+        <div class="flex items-center gap-4 pt-2">
+          <a href="reservations.html" class="btn-rosewood px-7 py-3 rounded-full text-xs font-bold shadow-lg shadow-[#7a2e44]/25 transition-all">
+            Reserve Garden Table
+          </a>
+          <a href="menu.html" class="btn-teal px-6 py-3 rounded-full text-xs font-bold shadow-md transition-all">
+            Explore Menu →
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Hero Visual Image Grid -->
+      <div class="lg:col-span-6">
+        <div class="grid grid-cols-2 gap-4">
+          <div class="space-y-4">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Garden Patio" class="rounded-3xl object-cover h-64 w-full shadow-md border border-teal-200" />
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Espresso Cake" class="rounded-3xl object-cover h-48 w-full shadow-md border border-teal-200" />
+          </div>
+          <div class="space-y-4 pt-8">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Bistro Decor" class="rounded-3xl object-cover h-48 w-full shadow-md border border-teal-200" />
+            <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=600&q=80" alt="Pet Lawn" class="rounded-3xl object-cover h-64 w-full shadow-md border border-teal-200" />
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FEATURED BESTSELLERS -->
+  <section class="py-20 bg-white border-y border-teal-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <div class="flex items-end justify-between mb-12">
+        <div>
+          <span class="badge-pink px-3 py-1 rounded-full text-xs font-bold inline-block mb-2">Chef Bestsellers</span>
+          <h2 class="text-4xl font-bold font-heading text-[#24161a]">Signature Culinary Delights</h2>
+        </div>
+        <a href="menu.html" class="text-xs font-bold text-[#7a2e44] hover:underline flex items-center gap-1">
+          View Full Menu & Prices →
+        </a>
+      </div>
+
+      <div id="featured-bestsellers-grid" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
+
+    </div>
+  </section>
+
+  <!-- PET GARDEN SPOTLIGHT -->
+  <section class="py-20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="teal-card p-8 md:p-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        
+        <div class="lg:col-span-7 space-y-6">
+          <span class="badge-olive px-3.5 py-1 rounded-full text-xs font-bold inline-block">100% Pet Friendly 🐾</span>
+          <h2 class="text-4xl font-bold font-heading text-[#24161a]">
+            Bring Your Furry Companions to Our Outdoor Garden
+          </h2>
+          <p class="text-sm text-neutral-600 leading-relaxed">
+            Our outdoor garden patio in Saidulajab offers fresh water bowls, treats, and shaded seating for you and your pets to enjoy a relaxed afternoon together.
+          </p>
+
+          <a href="pet-garden.html" class="inline-flex items-center gap-2 btn-teal px-7 py-3 rounded-full text-xs font-bold transition-all shadow-md">
+            Explore Pet Garden Details 🐾
+          </a>
+        </div>
+
+        <div class="lg:col-span-5">
+          <img src="https://images.unsplash.com/photo-1543466835-00a7907e9de1?auto=format&fit=crop&w=800&q=80" alt="Pet Lawn" class="rounded-2xl object-cover h-72 w-full shadow-md" />
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#24161a] text-white py-16 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="space-y-3">
+        <h3 class="text-3xl font-bold font-heading text-white" data-brand="name">Rose Cafe</h3>
+        <p class="text-neutral-300" data-brand="shortDesc"></p>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-[#e8a2b3] mb-3">Pages</h4>
+        <ul class="space-y-2 text-neutral-300">
+          <li><a href="index.html" class="hover:text-[#e8a2b3] transition-colors">Home</a></li>
+          <li><a href="menu.html" class="hover:text-[#e8a2b3] transition-colors">Menu & Ordering</a></li>
+          <li><a href="wellness-knowledge.html" class="hover:text-[#e8a2b3] transition-colors">Culinary Science 🧬</a></li>
+          <li><a href="about.html" class="hover:text-[#e8a2b3] transition-colors">Our Story & Gallery</a></li>
+          <li><a href="pet-garden.html" class="hover:text-[#e8a2b3] transition-colors">Pet Garden 🐾</a></li>
+          <li><a href="reservations.html" class="hover:text-[#e8a2b3] transition-colors">Reservations & Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-[#e8a2b3] mb-3">Location</h4>
+        <ul class="space-y-1 text-neutral-300">
+          <li>📍 2, Westend Marg, Saidulajab, Saket</li>
+          <li>🚇 Saket Metro (5 Min Walk)</li>
+          <li>📞 +91 98101 01132</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-[#e8a2b3] mb-3">Hours</h4>
+        <p class="text-neutral-300 mb-1">Monday - Sunday</p>
+        <p class="text-base font-bold text-white mb-3">12:00 PM - 11:00 PM</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story & Atmosphere | Rose Cafe Saket</title>
+  
+  <!-- Google Fonts: Playfair Display, Dancing Script, Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Dancing Script"', 'cursive'],
+            sans: ['"Outfit"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-[#fdf6f8] text-[#2b1b20] font-sans antialiased">
+
+  <!-- NAVBAR -->
+  <header id="main-navbar" class="sticky top-0 z-40 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="text-3xl font-bold font-heading text-[#2b1b20] tracking-tight" data-brand="name">Rose Cafe</span>
+        <span class="badge-rose px-2.5 py-0.5 rounded-full text-xs font-bold">Our Story</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 font-semibold text-xs tracking-wider uppercase text-neutral-600">
+        <a href="index.html" class="hover:text-[#c46b85] transition-colors">Home</a>
+        <a href="menu.html" class="hover:text-[#c46b85] transition-colors">Menu</a>
+        <a href="wellness-knowledge.html" class="hover:text-[#c46b85] transition-colors">Food Science 🧬</a>
+        <a href="about.html" class="text-[#c46b85] font-bold">Our Story</a>
+        <a href="pet-garden.html" class="hover:text-[#c46b85] transition-colors">Pet Garden 🐾</a>
+        <a href="reservations.html" class="hover:text-[#c46b85] transition-colors">Reservations</a>
+      </nav>
+
+      <a href="reservations.html" class="bg-[#c46b85] hover:bg-[#a85069] text-white px-6 py-2.5 rounded-full text-xs font-bold shadow-md shadow-[#c46b85]/20 transition-all transform hover:scale-105">
+        Book Table
+      </a>
+    </div>
+  </header>
+
+  <!-- STORY HERO -->
+  <section class="py-16 text-center max-w-3xl mx-auto px-4 space-y-3">
+    <span class="badge-rose px-4 py-1 rounded-full text-xs font-bold inline-block">Victorian Heritage in Saidulajab</span>
+    <h1 class="text-5xl font-bold font-heading text-[#2b1b20]">Our Victorian Cottage Story</h1>
+    <p class="font-script text-2xl text-[#c46b85]">"Crafted with distress-painted pastels and floral warmth..."</p>
+    <p class="text-sm text-neutral-600 leading-relaxed max-w-xl mx-auto">
+      Tucked away in the quiet lanes of Saidulajab near Saket, Rose Cafe was born out of a passion for cozy Victorian aesthetics, pastel hues, and artisanal food cooked with love.
+    </p>
+  </section>
+
+  <!-- STORY CONTENT -->
+  <section class="py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div class="lg:col-span-6 space-y-6">
+        <h2 class="text-4xl font-bold font-heading text-[#2b1b20]">A Countryside Sanctuary in Saket</h2>
+        <p class="text-xs text-neutral-600 leading-relaxed">
+          From hand-picked floral upholstery and fairy lights to our open-air garden courtyard, every detail is crafted to offer a peaceful retreat from the bustling city.
+        </p>
+
+        <div class="grid grid-cols-2 gap-4 pt-2">
+          <div class="rose-card p-4">
+            <h4 class="font-bold text-base font-heading text-[#c46b85] mb-1">Artisanal Bakery</h4>
+            <p class="text-[11px] text-neutral-500">Freshly baked cakes and pastries every morning.</p>
+          </div>
+          <div class="rose-card-blue p-4">
+            <h4 class="font-bold text-base font-heading text-[#4a6c80] mb-1">Pet Sanctuary 🐾</h4>
+            <p class="text-[11px] text-neutral-500">Shaded outdoor garden lawn for pets.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" alt="Rose Cafe Decor" class="rounded-3xl object-cover h-96 w-full shadow-lg" />
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="py-16 bg-white border-t border-pink-100">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-xl mx-auto mb-12">
+        <span class="badge-rose px-3.5 py-1 rounded-full text-xs font-bold inline-block mb-2">Visual Tour</span>
+        <h2 class="text-4xl font-bold font-heading text-[#2b1b20]">Victorian Ambiance</h2>
+      </div>
+
+      <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightbox-modal" class="fixed inset-0 modal-overlay z-50 flex items-center justify-center p-4 hidden" onclick="closeLightbox()">
+    <div class="relative max-w-4xl w-full" onclick="event.stopPropagation()">
+      <button onclick="closeLightbox()" class="absolute -top-10 right-0 text-white text-xl font-bold">✕ Close</button>
+      <img id="lightbox-img" src="" alt="Gallery Image" class="w-full h-auto max-h-[80vh] object-contain rounded-2xl shadow-2xl" />
+      <p id="lightbox-caption" class="text-center text-white text-sm font-bold mt-4"></p>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#2b1b20] text-white py-16 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div>
+        <h3 class="text-3xl font-bold font-heading text-white mb-2" data-brand="name">Rose Cafe</h3>
+        <p class="text-neutral-300" data-brand="shortDesc"></p>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Pages</h4>
+        <ul class="space-y-2 text-neutral-300">
+          <li><a href="index.html" class="hover:text-pink-300">Home</a></li>
+          <li><a href="menu.html" class="hover:text-pink-300">Menu</a></li>
+          <li><a href="wellness-knowledge.html" class="hover:text-pink-300">Food Science 🧬</a></li>
+          <li><a href="about.html" class="hover:text-pink-300">Our Story</a></li>
+          <li><a href="pet-garden.html" class="hover:text-pink-300">Pet Garden 🐾</a></li>
+          <li><a href="reservations.html" class="hover:text-pink-300">Reservations</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Location</h4>
+        <ul class="space-y-1 text-neutral-300">
+          <li>📍 Saidulajab, Saket, Delhi</li>
+          <li>🚇 Saket Metro (5 Min Walk)</li>
+          <li>📞 +91 98101 01132</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Hours</h4>
+        <p class="text-neutral-300">Daily: 12:00 PM - 11:00 PM</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

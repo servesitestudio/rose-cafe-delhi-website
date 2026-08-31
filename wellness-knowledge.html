@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Culinary Science & Nutritional Knowledge | Rose Cafe Saket</title>
+  
+  <!-- Google Fonts: Playfair Display, Dancing Script, Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Dancing Script"', 'cursive'],
+            sans: ['"Outfit"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-[#fdf6f8] text-[#2b1b20] font-sans antialiased">
+
+  <!-- NAVBAR -->
+  <header id="main-navbar" class="sticky top-0 z-40 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="text-3xl font-bold font-heading text-[#2b1b20] tracking-tight" data-brand="name">Rose Cafe</span>
+        <span class="badge-rose px-2.5 py-0.5 rounded-full text-xs font-bold">Food Science 🧬</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 font-semibold text-xs tracking-wider uppercase text-neutral-600">
+        <a href="index.html" class="hover:text-[#c46b85] transition-colors">Home</a>
+        <a href="menu.html" class="hover:text-[#c46b85] transition-colors">Menu</a>
+        <a href="wellness-knowledge.html" class="text-[#c46b85] font-bold">Food Science 🧬</a>
+        <a href="about.html" class="hover:text-[#c46b85] transition-colors">Our Story</a>
+        <a href="pet-garden.html" class="hover:text-[#c46b85] transition-colors">Pet Garden 🐾</a>
+        <a href="reservations.html" class="hover:text-[#c46b85] transition-colors">Reservations</a>
+      </nav>
+
+      <a href="reservations.html" class="bg-[#c46b85] hover:bg-[#a85069] text-white px-6 py-2.5 rounded-full text-xs font-bold shadow-md shadow-[#c46b85]/20 transition-all transform hover:scale-105">
+        Book Table
+      </a>
+    </div>
+  </header>
+
+  <!-- USP HERO -->
+  <section class="py-16 text-center max-w-3xl mx-auto px-4 space-y-3">
+    <span class="badge-rose px-4 py-1 rounded-full text-xs font-bold inline-block">⚡ Our Signature USP: Transparent Food Science</span>
+    <h1 class="text-5xl font-bold font-heading text-[#2b1b20]">The Science of Culinary Wellness</h1>
+    <p class="font-script text-2xl text-[#c46b85]">"Nourishing both body and mind with every dish..."</p>
+    <p class="text-sm text-neutral-600 leading-relaxed max-w-xl mx-auto">
+      Discover the bioactive compounds, antioxidants, and physiological health benefits built into every dish at Rose Cafe.
+    </p>
+  </section>
+
+  <!-- SCIENCE GRID -->
+  <section class="py-12 pb-24">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+      
+      <!-- Spaghetti Card -->
+      <div class="rose-card p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <div class="relative overflow-hidden rounded-xl h-48 mb-4">
+            <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80" alt="Spaghetti" class="w-full h-full object-cover" />
+            <div class="absolute top-2 right-2 bg-emerald-600 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
+              ❤️ Heart Health
+            </div>
+          </div>
+          <h3 class="text-2xl font-bold font-heading text-[#2b1b20] mb-1">Spaghetti Aglio Olio</h3>
+          <span class="text-xs text-[#c46b85] font-bold block mb-3">Garlic Allicin & Olive Oil Polyphenols</span>
+          <ul class="space-y-2 text-xs text-neutral-600">
+            <li>✓ <strong>Garlic Allicin:</strong> Antimicrobial & arterial elasticity support.</li>
+            <li>✓ <strong>Olive Oil Polyphenols:</strong> Hydroxytyrosol protects LDL cholesterol.</li>
+            <li>✓ <strong>Chili Capsaicin:</strong> Stimulates metabolic rate & endorphins.</li>
+          </ul>
+        </div>
+        <div class="pt-3 border-t border-pink-100 flex items-center justify-between">
+          <span class="text-xs font-bold text-[#c46b85]">₹525</span>
+          <button onclick="triggerQuickOrder('Spaghetti Aglio Olio', '₹525')" class="text-xs bg-[#c46b85] hover:bg-[#a85069] text-white px-4 py-1.5 rounded-full font-bold shadow">
+            Order
+          </button>
+        </div>
+      </div>
+
+      <!-- Rose Cold Brew Card -->
+      <div class="rose-card-blue p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <div class="relative overflow-hidden rounded-xl h-48 mb-4">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=600&q=80" alt="Cold Brew" class="w-full h-full object-cover" />
+            <div class="absolute top-2 right-2 bg-purple-600 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
+              ✨ Skin & Stress Relief
+            </div>
+          </div>
+          <h3 class="text-2xl font-bold font-heading text-[#2b1b20] mb-1">Rose & Lavender Cold Brew</h3>
+          <span class="text-xs text-[#c46b85] font-bold block mb-3">Rose Flavonoids & Lavender Linalool</span>
+          <ul class="space-y-2 text-xs text-neutral-600">
+            <li>✓ <strong>Rose Extract:</strong> Vitamin C & bioflavonoids for skin hydration.</li>
+            <li>✓ <strong>Lavender Linalool:</strong> Reduces cortisol levels for stress relief.</li>
+            <li>✓ <strong>Cold Brew:</strong> 67% less acid, gentle on stomach.</li>
+          </ul>
+        </div>
+        <div class="pt-3 border-t border-blue-100 flex items-center justify-between">
+          <span class="text-xs font-bold text-[#c46b85]">₹295</span>
+          <button onclick="triggerQuickOrder('Rose & Lavender Cold Brew', '₹295')" class="text-xs bg-[#c46b85] hover:bg-[#a85069] text-white px-4 py-1.5 rounded-full font-bold shadow">
+            Order
+          </button>
+        </div>
+      </div>
+
+      <!-- Espresso Cake Card -->
+      <div class="rose-card p-6 flex flex-col justify-between space-y-4">
+        <div>
+          <div class="relative overflow-hidden rounded-xl h-48 mb-4">
+            <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=600&q=80" alt="Espresso Cake" class="w-full h-full object-cover" />
+            <div class="absolute top-2 right-2 bg-blue-600 text-white text-[11px] font-bold px-3 py-1 rounded-full shadow">
+              🧠 Brain Focus
+            </div>
+          </div>
+          <h3 class="text-2xl font-bold font-heading text-[#2b1b20] mb-1">Espresso Caramel Cake</h3>
+          <span class="text-xs text-[#c46b85] font-bold block mb-3">Chlorogenic Acid & Coffee Polyphenols</span>
+          <ul class="space-y-2 text-xs text-neutral-600">
+            <li>✓ <strong>Espresso Caffeine:</strong> Enhances alertness and processing speed.</li>
+            <li>✓ <strong>Chlorogenic Acid:</strong> Protects brain cells against oxidation.</li>
+            <li>✓ <strong>Whole Grain Base:</strong> Sustained glucose release.</li>
+          </ul>
+        </div>
+        <div class="pt-3 border-t border-pink-100 flex items-center justify-between">
+          <span class="text-xs font-bold text-[#c46b85]">₹345</span>
+          <button onclick="triggerQuickOrder('Espresso Caramel Cake', '₹345')" class="text-xs bg-[#c46b85] hover:bg-[#a85069] text-white px-4 py-1.5 rounded-full font-bold shadow">
+            Order
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- QUICK ORDER MODAL -->
+  <div id="order-modal" class="fixed inset-0 modal-overlay z-50 flex items-center justify-center p-4 hidden">
+    <div class="rose-card max-w-md w-full p-6 relative">
+      <button id="close-order-modal-btn" class="absolute top-4 right-4 text-neutral-400 text-lg font-bold">✕</button>
+      <h3 id="order-item-name" class="text-2xl font-bold font-heading mb-1">Item Name</h3>
+      <p id="order-item-price" class="text-sm font-bold text-[#c46b85] mb-4">Price</p>
+
+      <form id="order-form" class="space-y-3 text-xs">
+        <div>
+          <label class="block text-xs font-bold text-neutral-700 mb-1">Quantity</label>
+          <input type="number" id="order-qty" min="1" max="10" value="1" class="w-full px-3.5 py-2 rounded-xl border border-pink-200 focus:outline-none focus:border-[#c46b85]" />
+        </div>
+        <div>
+          <label class="block text-xs font-bold text-neutral-700 mb-1">Special Notes</label>
+          <textarea placeholder="e.g. Less spice..." class="w-full px-3.5 py-2 rounded-xl border border-pink-200 focus:outline-none focus:border-[#c46b85] h-16"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-[#c46b85] hover:bg-[#a85069] text-white font-bold py-3 rounded-xl shadow-lg transition-all">
+          Add to Reservation Note
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#2b1b20] text-white py-16 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div>
+        <h3 class="text-3xl font-bold font-heading text-white mb-2" data-brand="name">Rose Cafe</h3>
+        <p class="text-neutral-300" data-brand="shortDesc"></p>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Pages</h4>
+        <ul class="space-y-2 text-neutral-300">
+          <li><a href="index.html" class="hover:text-pink-300">Home</a></li>
+          <li><a href="menu.html" class="hover:text-pink-300">Menu</a></li>
+          <li><a href="wellness-knowledge.html" class="hover:text-pink-300">Food Science 🧬</a></li>
+          <li><a href="about.html" class="hover:text-pink-300">Our Story</a></li>
+          <li><a href="pet-garden.html" class="hover:text-pink-300">Pet Garden 🐾</a></li>
+          <li><a href="reservations.html" class="hover:text-pink-300">Reservations</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Location</h4>
+        <ul class="space-y-1 text-neutral-300">
+          <li>📍 Saidulajab, Saket, Delhi</li>
+          <li>🚇 Saket Metro (5 Min Walk)</li>
+          <li>📞 +91 98101 01132</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Hours</h4>
+        <p class="text-neutral-300">Daily: 12:00 PM - 11:00 PM</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

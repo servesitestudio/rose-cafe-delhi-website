@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Table Reservations & Contact | Rose Cafe Saket</title>
+  
+  <!-- Google Fonts: Playfair Display, Dancing Script, Outfit -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            heading: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Dancing Script"', 'cursive'],
+            sans: ['"Outfit"', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="style.css" />
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="bg-[#fdf6f8] text-[#2b1b20] font-sans antialiased">
+
+  <!-- NAVBAR -->
+  <header id="main-navbar" class="sticky top-0 z-40 transition-all duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="index.html" class="flex items-center gap-3">
+        <span class="text-3xl font-bold font-heading text-[#2b1b20] tracking-tight" data-brand="name">Rose Cafe</span>
+        <span class="badge-rose px-2.5 py-0.5 rounded-full text-xs font-bold">Reservations</span>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-7 font-semibold text-xs tracking-wider uppercase text-neutral-600">
+        <a href="index.html" class="hover:text-[#c46b85] transition-colors">Home</a>
+        <a href="menu.html" class="hover:text-[#c46b85] transition-colors">Menu</a>
+        <a href="wellness-knowledge.html" class="hover:text-[#c46b85] transition-colors">Food Science 🧬</a>
+        <a href="about.html" class="hover:text-[#c46b85] transition-colors">Our Story</a>
+        <a href="pet-garden.html" class="hover:text-[#c46b85] transition-colors">Pet Garden 🐾</a>
+        <a href="reservations.html" class="text-[#c46b85] font-bold">Reservations</a>
+      </nav>
+
+      <a href="reservations.html" class="bg-[#c46b85] hover:bg-[#a85069] text-white px-6 py-2.5 rounded-full text-xs font-bold shadow-md shadow-[#c46b85]/20 transition-all transform hover:scale-105">
+        Book Table
+      </a>
+    </div>
+  </header>
+
+  <!-- RESERVATIONS & CONTACT -->
+  <section class="py-16">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+      
+      <!-- Contact Info -->
+      <div class="lg:col-span-5 space-y-6">
+        <span class="badge-rose px-3.5 py-1 rounded-full text-xs font-bold inline-block">Online Table Booking</span>
+        <h1 class="text-5xl font-bold font-heading text-[#2b1b20]">Reserve Your Table</h1>
+        <p class="font-script text-2xl text-[#c46b85]">"We look forward to hosting you..."</p>
+
+        <div class="rose-card p-6 space-y-3 text-xs">
+          <div class="flex items-start gap-2">
+            <span class="text-[#c46b85] font-bold">📍 Address:</span>
+            <span data-brand="address">2, Westend Marg, Saidulajab, Saket, New Delhi, 110030</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-[#c46b85] font-bold">🚇 Metro:</span>
+            <span data-brand="metro">Saket Metro Station (Yellow Line) - 5 Min Walk</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-[#c46b85] font-bold">📞 Phone:</span>
+            <span data-brand="phone">+91 98101 01132</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="text-[#c46b85] font-bold">📧 Email:</span>
+            <span data-brand="email">rosecafedelhi@gmail.com</span>
+          </div>
+        </div>
+
+        <div class="rose-card-blue p-6 space-y-2 text-xs">
+          <h4 class="font-bold text-sm font-heading text-[#2b1b20]">Operating Hours</h4>
+          <div class="flex justify-between py-1 border-b border-blue-100">
+            <span>Monday - Sunday</span>
+            <span class="font-bold text-[#c46b85]">12:00 PM - 11:00 PM</span>
+          </div>
+          <div class="flex justify-between py-1">
+            <span>Kitchen Last Order</span>
+            <span class="font-bold text-neutral-700">10:30 PM</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Booking Form -->
+      <div class="lg:col-span-7">
+        <div class="rose-card p-8">
+          <h3 class="text-3xl font-bold font-heading mb-1 text-[#2b1b20]">Table Booking Form</h3>
+          <p class="text-xs text-neutral-500 mb-6">Receive an instant reservation reference ID upon confirmation.</p>
+
+          <form id="reservation-form" class="space-y-4 text-xs">
+            <div>
+              <label class="block font-bold text-neutral-700 mb-1">Your Full Name</label>
+              <input type="text" required placeholder="e.g. Aarav Mehta" class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:border-[#c46b85]" />
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block font-bold text-neutral-700 mb-1">Phone Number</label>
+                <input type="tel" required placeholder="+91 98765 43210" class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:border-[#c46b85]" />
+              </div>
+              <div>
+                <label class="block font-bold text-neutral-700 mb-1">Guests</label>
+                <select class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:border-[#c46b85]">
+                  <option>1 Person</option>
+                  <option selected>2 Guests (Date)</option>
+                  <option>3-4 Guests</option>
+                  <option>5+ Large Group</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-2 gap-4">
+              <div>
+                <label class="block font-bold text-neutral-700 mb-1">Date</label>
+                <input type="date" required class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:border-[#c46b85]" />
+              </div>
+              <div>
+                <label class="block font-bold text-neutral-700 mb-1">Preferred Time</label>
+                <select class="w-full px-4 py-2.5 rounded-xl border border-pink-200 focus:outline-none focus:border-[#c46b85]">
+                  <option>1:00 PM (Lunch)</option>
+                  <option>4:00 PM (High Tea)</option>
+                  <option>7:30 PM (Dinner)</option>
+                  <option>9:00 PM (Late Dinner)</option>
+                </select>
+              </div>
+            </div>
+
+            <div>
+              <label class="block font-bold text-neutral-700 mb-1">Seating Area Preference</label>
+              <div class="flex gap-4 pt-1">
+                <label class="flex items-center gap-2 cursor-pointer">
+                  <input type="radio" name="seating" checked class="text-[#c46b85]" />
+                  Outdoor Garden Patio 🌿
+                </label>
+                <label class="flex items-center gap-2 cursor-pointer">
+                  <input type="radio" name="seating" class="text-[#c46b85]" />
+                  Indoor Dining Room 🌹
+                </label>
+              </div>
+            </div>
+
+            <div class="flex items-center gap-2 pt-1">
+              <input type="checkbox" id="pet-checkbox" class="rounded text-[#c46b85]" />
+              <label for="pet-checkbox" class="text-neutral-600 font-medium">
+                I am bringing a pet 🐾 (Request water bowl & treat)
+              </label>
+            </div>
+
+            <button type="submit" class="w-full bg-[#c46b85] hover:bg-[#a85069] text-white font-bold py-3.5 rounded-xl shadow-lg transition-all mt-4">
+              Confirm Reservation Request
+            </button>
+          </form>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-[#2b1b20] text-white py-16 text-xs">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div>
+        <h3 class="text-3xl font-bold font-heading text-white mb-2" data-brand="name">Rose Cafe</h3>
+        <p class="text-neutral-300" data-brand="shortDesc"></p>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Pages</h4>
+        <ul class="space-y-2 text-neutral-300">
+          <li><a href="index.html" class="hover:text-pink-300">Home</a></li>
+          <li><a href="menu.html" class="hover:text-pink-300">Menu</a></li>
+          <li><a href="wellness-knowledge.html" class="hover:text-pink-300">Food Science 🧬</a></li>
+          <li><a href="about.html" class="hover:text-pink-300">Our Story</a></li>
+          <li><a href="pet-garden.html" class="hover:text-pink-300">Pet Garden 🐾</a></li>
+          <li><a href="reservations.html" class="hover:text-pink-300">Reservations</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Location</h4>
+        <ul class="space-y-1 text-neutral-300">
+          <li>📍 Saidulajab, Saket, Delhi</li>
+          <li>🚇 Saket Metro (5 Min Walk)</li>
+          <li>📞 +91 98101 01132</li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-bold uppercase tracking-wider text-pink-300 mb-3">Hours</h4>
+        <p class="text-neutral-300">Daily: 12:00 PM - 11:00 PM</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+  </script>
+</body>
+</html>

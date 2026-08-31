@@ -1,0 +1,161 @@
+/* -------------------------------------------------------------
+   Rose Cafe Delhi - Signature Mural Wall Palette & Theme
+   Extracted from iconic Rose Cafe Teal & Floral Wall Mural
+   Colors: Mural Teal (#7eaab0) • Blush Pink (#e8a2b3) • Deep Rosewood (#7a2e44) • Olive Leaf (#9fb283)
+------------------------------------------------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,600&display=swap');
+
+:root {
+  --font-heading: 'Playfair Display', Georgia, serif;
+  --font-script: 'Dancing Script', cursive;
+  --font-body: 'Outfit', -apple-system, sans-serif;
+
+  /* Iconic Mural Palette */
+  --mural-teal: #7eaab0;
+  --mural-teal-dark: #568187;
+  --blush-pink: #e8a2b3;
+  --deep-rosewood: #7a2e44;
+  --olive-leaf: #9fb283;
+
+  --bg-primary: #f4f8f8;
+  --bg-card: #ffffff;
+  --text-main: #24161a;
+  --text-muted: #5e6b6d;
+
+  --border-teal: rgba(126, 170, 176, 0.3);
+  --border-pink: rgba(232, 162, 179, 0.35);
+  --shadow-mural: 0 10px 30px -5px rgba(126, 170, 176, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-heading {
+  font-family: var(--font-heading) !important;
+  letter-spacing: -0.01em;
+}
+
+.font-script {
+  font-family: var(--font-script) !important;
+}
+
+/* -------------------------------------------------------------
+   Mural Signature Cards
+------------------------------------------------------------- */
+.teal-card {
+  background: #ffffff;
+  border: 1px solid var(--border-teal);
+  border-radius: 20px;
+  box-shadow: var(--shadow-mural);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.teal-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--mural-teal);
+  box-shadow: 0 15px 35px -5px rgba(126, 170, 176, 0.3);
+}
+
+.pink-card {
+  background: #fdf6f8;
+  border: 1px solid var(--border-pink);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px -5px rgba(232, 162, 179, 0.15);
+  transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.pink-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--blush-pink);
+}
+
+/* Accent Badges */
+.badge-teal {
+  background: rgba(126, 170, 176, 0.18);
+  color: #3b656b;
+  border: 1px solid rgba(126, 170, 176, 0.35);
+}
+
+.badge-[#e8a2b3], .badge-pink {
+  background: rgba(232, 162, 179, 0.2);
+  color: #8c3851;
+  border: 1px solid rgba(232, 162, 179, 0.4);
+}
+
+.badge-olive {
+  background: rgba(159, 178, 131, 0.2);
+  color: #4a5c36;
+  border: 1px solid rgba(159, 178, 131, 0.4);
+}
+
+/* Buttons */
+.btn-rosewood {
+  background-color: var(--deep-rosewood);
+  color: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.btn-rosewood:hover {
+  background-color: #612234;
+  transform: translateY(-1px);
+}
+
+.btn-teal {
+  background-color: var(--mural-teal);
+  color: #ffffff;
+  transition: all 0.25s ease;
+}
+
+.btn-teal:hover {
+  background-color: var(--mural-teal-dark);
+  transform: translateY(-1px);
+}
+
+/* Filter Pills */
+.filter-btn {
+  background: #ffffff;
+  border: 1px solid var(--border-teal);
+  color: var(--text-muted);
+  padding: 8px 22px;
+  border-radius: 30px;
+  font-weight: 500;
+  font-size: 0.85rem;
+  transition: all 0.25s ease;
+  cursor: pointer;
+}
+
+.filter-btn.active, .filter-btn:hover {
+  background: var(--mural-teal);
+  color: #ffffff;
+  border-color: var(--mural-teal);
+  box-shadow: 0 4px 15px rgba(126, 170, 176, 0.35);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 7px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--mural-teal);
+  border-radius: 4px;
+}
+
+/* Modal Overlay */
+.modal-overlay {
+  background: rgba(36, 22, 26, 0.65);
+  backdrop-filter: blur(8px);
+}
